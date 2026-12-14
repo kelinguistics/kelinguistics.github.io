@@ -132,6 +132,12 @@ ninja.data = [{
           section: "News",},{id: "news-presenting-a-talk-titled-social-inference-in-pre-lexical-processing-how-speaker-identity-reshapes-phonetic-ambiguity-resolution-in-bilingual-speech-perception-at-lsa2026-annual-meeting",
           title: 'Presenting a talk titled “Social Inference in Pre-lexical Processing: How Speaker Identity Reshapes...',
           description: "",
+          section: "News",},{id: "news-presented-a-poster-titled-dis-fluency-in-connected-code-mixed-speech-insights-from-spanish-english-bilingual-reading-aloud-at-the-psychonomic-society-s-67th-annual-meeting-in-san-diego",
+          title: 'Presented a poster titled “(Dis)fluency in connected code-mixed speech: Insights from Spanish-English bilingual...',
+          description: "",
+          section: "News",},{id: "news-presenting-a-poster-titled-language-mode-and-speaker-specificity-in-speech-f0-evidence-from-bidirectional-bilingual-speech-production-at-the-191st-meeting-of-the-acoustical-society-of-america-in-baltimore-on-december-16-poster-2asc5",
+          title: 'Presenting a poster titled “Language-, mode-, and speaker-specificity in speech F0: Evidence from...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
